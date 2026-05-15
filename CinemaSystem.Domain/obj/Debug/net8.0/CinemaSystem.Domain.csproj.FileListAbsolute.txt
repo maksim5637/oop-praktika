@@ -1,0 +1,12 @@
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\bin\Debug\net8.0\CinemaSystem.Domain.deps.json
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\bin\Debug\net8.0\CinemaSystem.Domain.dll
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\bin\Debug\net8.0\CinemaSystem.Domain.pdb
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\CinemaSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\CinemaSystem.Domain.AssemblyInfoInputs.cache
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\CinemaSystem.Domain.AssemblyInfo.cs
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\CinemaSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\CinemaSystem.Domain.sourcelink.json
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\CinemaSystem.Domain.dll
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\refint\CinemaSystem.Domain.dll
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\CinemaSystem.Domain.pdb
+C:\Users\Максік ЛОХ\Downloads\Zvit_OOP_Polishchuk\Zvit_OOP_Polishchuk\CinemaSystem_Code\CinemaSystem.Domain\obj\Debug\net8.0\ref\CinemaSystem.Domain.dll
